@@ -72,7 +72,7 @@ NICE_TO_HAVE_FEATURES = {
     "dynamic_schema": "Supports changing the schema per-query",
     "catalog": "Supports catalogs",
     "dynamic_catalog": "Supports changing the catalog per-query",
-    "ssh_tunneling": "Can be connected thru an SSH tunnel",
+    "ssh_tunneling": "Can be connected through an SSH tunnel",
     "query_cancelation": "Allows query to be canceled",
     "get_metrics": "Returns additional metrics on dataset creation",
     "where_latest_partition": "Supports querying the latest partition only",
